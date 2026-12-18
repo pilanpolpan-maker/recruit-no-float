@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="recruitsnofloat"
+version="1.0.7"
+displayName="Recruits No Float"
+description='''
+Lightweight underwater walking patch for Recruits wearing Create diving boots on NeoForge 1.21.1. Fixes orbital looping and long-range chunked stepping.
+'''
+
+[[mixins]]
+config="recruitsnofloat.mixins.json"
+
+[[dependencies.recruitsnofloat]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.recruitsnofloat]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1,1.22)"
+    ordering="NONE"
+    side="BOTH"

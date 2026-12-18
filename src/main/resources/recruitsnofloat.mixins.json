@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.example.recruitsnofloat.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "RecruitFloatGoalMixin",
+    "RecruitWaterBehaviorMixin",
+    "RecruitsPathNodeEvaluatorMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
